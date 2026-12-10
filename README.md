@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0053-maximum-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -66,11 +67,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/FeatureSmith25/Leet-Code-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Math
 |  |
